@@ -1,4 +1,4 @@
-const CACHE_NAME = 'app-futeba-v11';
+const CACHE_NAME = 'app-futeba-v12';
 const ASSETS = [
   '/',
   '/domingo',
